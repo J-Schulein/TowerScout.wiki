@@ -4,7 +4,7 @@
 
 > **Audience:** Users who choose Podman and their Local IT staff. **Applies
 > to:** The next final Windows release. **Last reviewed:** 2026-10-20.
-> **Publication state:** Local draft.
+> **Publication state:** Published fork preview (not official release documentation).
 
 Podman is one supported way to run TowerScout. On Windows it runs Linux
 containers inside a named Podman machine. TowerScout's tested path uses the

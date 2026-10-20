@@ -3,7 +3,7 @@
 # Everyday Commands
 
 > **Audience:** TowerScout users. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-05. **Publication state:** Local draft.
+> release. **Last reviewed:** 2026-10-05. **Publication state:** Published fork preview (not official release documentation).
 
 Run these commands from the extracted application folder. To open PowerShell
 there, open the folder in File Explorer, click the address bar, type

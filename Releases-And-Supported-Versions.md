@@ -3,7 +3,7 @@
 # Releases And Supported Versions
 
 > **Audience:** All users. **Applies to:** Public TowerScout releases.
-> **Last reviewed:** 2026-10-02. **Publication state:** Local draft; the next
+> **Last reviewed:** 2026-10-02. **Publication state:** Published fork preview (not official release documentation); the next
 > final release is not yet frozen or published.
 
 Use the [TowerScout Releases page](https://github.com/J-Schulein/TowerScout/releases)

@@ -3,7 +3,7 @@
 # Install And First Run
 
 > **Audience:** New Windows users. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-20. **Publication state:** Local draft;
+> release. **Last reviewed:** 2026-10-20. **Publication state:** Published fork preview (not official release documentation);
 > final filenames and hashes will appear in the authoritative release record.
 
 This page keeps the first-use path continuous: prepare, download, verify,

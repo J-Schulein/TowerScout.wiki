@@ -3,7 +3,7 @@
 # Choose Your Setup
 
 > **Audience:** New users and Local IT. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-20. **Publication state:** Local draft.
+> release. **Last reviewed:** 2026-10-20. **Publication state:** Published fork preview (not official release documentation).
 
 Make three separate choices. Choosing one item does not choose the others.
 

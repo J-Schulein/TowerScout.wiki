@@ -3,7 +3,7 @@
 # Before You Install
 
 > **Audience:** New users and Local IT. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-20. **Publication state:** Local draft.
+> release. **Last reviewed:** 2026-10-20. **Publication state:** Published fork preview (not official release documentation).
 
 Use this page to decide whether the computer is ready and what to do when a
 requirement is missing. You do not need Docker and Podman; install one. You do

@@ -4,7 +4,7 @@
 
 > **Audience:** Users choosing GPU processing and their Local IT staff.
 > **Applies to:** The next final Windows release. **Last reviewed:**
-> 2026-10-02. **Publication state:** Local draft; the final tested GPU matrix
+> 2026-10-02. **Publication state:** Published fork preview (not official release documentation); the final tested GPU matrix
 > belongs in the release record.
 
 GPU processing is optional. CPU remains a supported choice on any otherwise

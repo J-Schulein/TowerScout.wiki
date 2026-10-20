@@ -4,7 +4,7 @@
 
 > **Audience:** Local IT, security, and workstation administrators. **Applies
 > to:** The next final Windows release. **Last reviewed:** 2026-10-20.
-> **Publication state:** Local draft.
+> **Publication state:** Published fork preview (not official release documentation).
 
 The end user chooses Docker or Podman, CPU or a compatible NVIDIA GPU, and
 Google Maps or Azure Maps. Local IT confirms that the chosen prerequisites,

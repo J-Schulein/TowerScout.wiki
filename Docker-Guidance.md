@@ -4,7 +4,7 @@
 
 > **Audience:** Users who choose Docker and their Local IT staff. **Applies
 > to:** The next final Windows release. **Last reviewed:** 2026-10-02.
-> **Publication state:** Local draft.
+> **Publication state:** Published fork preview (not official release documentation).
 
 Docker Desktop is one supported way to run TowerScout. You may use CPU or a
 compatible NVIDIA GPU.

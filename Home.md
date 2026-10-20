@@ -3,7 +3,7 @@
 # TowerScout: Start Here
 
 > **Audience:** New users and Local IT. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-02. **Publication state:** Local draft;
+> release. **Last reviewed:** 2026-10-02. **Publication state:** Published fork preview (not official release documentation);
 > do not treat this page as a published release announcement.
 
 TowerScout is a local Windows application that helps a person review aerial or

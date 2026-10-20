@@ -3,7 +3,7 @@
 # Demo Video And Written Walkthrough
 
 > **Audience:** New users and trainers. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-02. **Publication state:** Local draft;
+> release. **Last reviewed:** 2026-10-02. **Publication state:** Published fork preview (not official release documentation);
 > final screenshots and video are intentionally pending the frozen candidate.
 
 The written instructions are the complete path. A video is optional and must
