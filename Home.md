@@ -28,17 +28,17 @@ scripts.
 
 Follow these pages in order. You do not need to read every advanced page.
 
-1. [Before You Install](Before-You-Install) â€” check the computer and learn
+1. [Before You Install](Before-You-Install) — check the computer and learn
    what you may need to install.
-2. [Choose Your Setup](Choose-Your-Setup) â€” choose an engine, processing mode,
+2. [Choose Your Setup](Choose-Your-Setup) — choose an engine, processing mode,
    and map provider.
-3. [Google And Azure API Credentials](Google-And-Azure-API-Credentials) â€” get
+3. [Google And Azure API Credentials](Google-And-Azure-API-Credentials) — get
    one provider credential before first use.
-4. [Install And First Run](Install-And-First-Run) â€” download, verify, extract,
+4. [Install And First Run](Install-And-First-Run) — download, verify, extract,
    start, configure, and try TowerScout.
-5. [Everyday Commands](Everyday-Commands) â€” save your choices and reopen or
+5. [Everyday Commands](Everyday-Commands) — save your choices and reopen or
    stop TowerScout later.
-6. [Troubleshooting And Safe Support](Troubleshooting-And-Safe-Support) â€” use
+6. [Troubleshooting And Safe Support](Troubleshooting-And-Safe-Support) — use
    symptom-based help without sharing private data.
 
 If your organization manages the computer, give Local IT the
