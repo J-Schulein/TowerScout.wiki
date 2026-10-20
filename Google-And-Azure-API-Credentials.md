@@ -4,7 +4,7 @@
 
 > **Audience:** New users and Local IT. **Applies to:** The provider you choose
 > and its current terms. **Last reviewed:** 2026-10-06. **Publication state:**
-> Local draft; current Google labels were checked against official provider
+> Published fork preview (not official release documentation); current Google labels were checked against official provider
 > documentation, but final live setup remains part of candidate validation.
 
 TowerScout needs one working Google Maps API key or one Azure Maps subscription

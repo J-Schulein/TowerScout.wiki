@@ -3,8 +3,7 @@
 # Licensing, Privacy, And Provider Terms
 
 > **Audience:** Users, Local IT, and maintainers. **Applies to:** The selected
-> final release. **Last reviewed:** 2026-10-02. **Publication state:** Local
-> draft.
+> final release. **Last reviewed:** 2026-10-02. **Publication state:** Published fork preview (not official release documentation).
 
 TowerScout's source license does not grant permission to use Google Maps,
 Azure Maps, model/data inputs, or third-party components outside their own

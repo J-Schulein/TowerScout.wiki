@@ -3,8 +3,7 @@
 # Troubleshooting And Safe Support
 
 > **Audience:** TowerScout users and Local IT. **Applies to:** The next final
-> Windows release. **Last reviewed:** 2026-10-06. **Publication state:** Local
-> draft.
+> Windows release. **Last reviewed:** 2026-10-06. **Publication state:** Published fork preview (not official release documentation).
 
 Start with what you can see. Run commands from the extracted Application
 Package folder and use the same engine and port recorded for your setup.
