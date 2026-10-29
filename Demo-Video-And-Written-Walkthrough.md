@@ -1,39 +1,22 @@
-> **Fork documentation preview, not a supported-release announcement.** This rehearsal targets `J-Schulein/TowerScout.wiki`. Linked manuals are adoption-preparation source drafts; official cdcai downloads/images and final demo are not yet verified.
-
 # Demo Video And Written Walkthrough
 
-> **Audience:** New users and trainers. **Applies to:** The next final Windows
-> release. **Last reviewed:** 2026-10-02. **Publication state:** Published fork preview (not official release documentation);
-> final screenshots and video are intentionally pending the frozen candidate.
+> Current official downloads and support are maintained in the [official TowerScout wiki](https://github.com/cdcai/TowerScout/wiki). This legacy-fork guide mirrors that release guidance; use the official location first.
 
-The written instructions are the complete path. A video is optional and must
-never be the only explanation.
+> **Applies to:** [supported release v0.1.3-rc.1](https://github.com/cdcai/TowerScout/releases/tag/v0.1.3-rc.1). **Guide updated:** 2026-10-28.
 
-## Written Walkthrough
+The demonstration has been recorded and will be added here after its GitHub
+upload and link verification. You can follow the written walkthrough now; the
+Wiki pages do not depend on the video being available.
 
-1. Use [Before You Install](Before-You-Install) to prepare the computer.
-2. Make the three decisions on [Choose Your Setup](Choose-Your-Setup).
-3. Obtain one credential using
-   [Google And Azure API Credentials](Google-And-Azure-API-Credentials).
-4. Follow [Install And First Run](Install-And-First-Run) from download through
-   a small search and normal stop.
-5. Save the non-secret setup record from [Everyday Commands](Everyday-Commands).
+1. Read [Before You Install](Before-You-Install) and [Choose Your Setup](Choose-Your-Setup).
+2. Prepare one provider credential using [Google And Azure API Credentials](Google-And-Azure-API-Credentials).
+3. Follow [Install And First Run](Install-And-First-Run): download the supported packages/checksums, verify, extract, set up and configure one provider.
+4. Try a small non-sensitive detection and review the results. Follow
+   [Save Results And Restore A Review](Everyday-Commands#save-results-and-restore-a-review)
+   for separate CSV, KML, and dataset downloads. Keep the dataset ZIP for later restoration.
+5. Follow [Everyday Commands](Everyday-Commands) to stop/reopen. Restore the saved dataset if live results do not reappear.
+6. Use [Troubleshooting And Safe Support](Troubleshooting-And-Safe-Support) and the package's versioned Help when needed.
 
-## Final Visuals Required Before Publication
-
-After the exact candidate is frozen, add a small set of annotated,
-privacy-safe screenshots showing:
-
-- the correct GitHub release and four downloads;
-- the download folder before verification;
-- the extracted Application Package folder;
-- the Setup Wizard provider field using a fabricated/redacted key;
-- `setup_required` versus `ready`;
-- a small non-sensitive search, results review, and export; and
-- the matching stop and reopen commands.
-
-Every image needs useful alternative text. A final video must name its exact
-release/package/image identity, have captions and a transcript, contain no
-real key or sensitive location, and be replaced or clearly marked stale when
-the workflow changes. Until those checks pass, do not publish a placeholder as
-if it were a working final video.
+The video will supplement these instructions and the offline manuals. Use the
+written guidance for the supported release when a video step differs or when
+the video is unavailable.

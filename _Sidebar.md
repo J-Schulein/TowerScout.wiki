@@ -1,5 +1,3 @@
-> **Fork documentation preview, not a supported-release announcement.** This rehearsal targets `J-Schulein/TowerScout.wiki`. Linked manuals are adoption-preparation source drafts; official cdcai downloads/images and final demo are not yet verified.
-
 **TowerScout User Guide**
 
 - [Start Here](Home)

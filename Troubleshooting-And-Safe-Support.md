@@ -1,9 +1,8 @@
-> **Fork documentation preview, not a supported-release announcement.** This rehearsal targets `J-Schulein/TowerScout.wiki`. Linked manuals are adoption-preparation source drafts; official cdcai downloads/images and final demo are not yet verified.
-
 # Troubleshooting And Safe Support
 
-> **Audience:** TowerScout users and Local IT. **Applies to:** The next final
-> Windows release. **Last reviewed:** 2026-10-06. **Publication state:** Published fork preview (not official release documentation).
+> Current official downloads and support are maintained in the [official TowerScout wiki](https://github.com/cdcai/TowerScout/wiki). This legacy-fork guide mirrors that release guidance; use the official location first.
+
+> **Applies to:** [supported release v0.1.3-rc.1](https://github.com/cdcai/TowerScout/releases/tag/v0.1.3-rc.1). **Guide updated:** 2026-10-28.
 
 Start with what you can see. Run commands from the extracted Application
 Package folder and use the same engine and port recorded for your setup.
@@ -64,8 +63,8 @@ Certificate selection and trust import are Local IT or advanced-user tasks:
    procedure. Open `docs\package-guide.md` inside the extracted TowerScout
    Application Package and find **Provider-Key Validation Or TLS Failure**.
    That file matches the installed release. An
-   [online preview](https://github.com/J-Schulein/TowerScout/blob/ca24d6f351a505dc16d0ac4f407adc50eb034b03/docs/package-guide.md#provider-key-validation-or-tls-failure)
-   is also available, but `main` may describe a newer release.
+   [online preview](https://github.com/cdcai/TowerScout/blob/412411786f24b3dddda02506ca44bf9b77f9874d/docs/package-guide.md#provider-key-validation-or-tls-failure)
+   is pinned to the supported release's exact source revision.
 
 Do not disable TLS verification. If Local IT cannot confirm an approved
 certificate trust path, stop rather than weakening a computer or network
@@ -77,9 +76,8 @@ First use your organization's Local IT contact for Windows policy, software
 installation, proxy, firewall, TLS certificate, and managed-device issues.
 
 For a reproducible TowerScout defect that contains no sensitive data, use the
-[TowerScout GitHub issue tracker](https://github.com/J-Schulein/TowerScout/issues).
-The repository may transfer at handoff; use the issue link shown by the current
-repository. This is a public project record, not a staffed private help desk.
+[TowerScout GitHub issue tracker](https://github.com/cdcai/TowerScout/issues).
+Use the issue link shown by the official repository. This is a public project record, not a staffed private help desk.
 Do not name an individual as permanent support.
 
 If you have no Local IT and the safe checks do not resolve the problem, stop at

@@ -1,10 +1,8 @@
-> **Fork documentation preview, not a supported-release announcement.** This rehearsal targets `J-Schulein/TowerScout.wiki`. Linked manuals are adoption-preparation source drafts; official cdcai downloads/images and final demo are not yet verified.
-
 # Docker Guidance
 
-> **Audience:** Users who choose Docker and their Local IT staff. **Applies
-> to:** The next final Windows release. **Last reviewed:** 2026-10-02.
-> **Publication state:** Published fork preview (not official release documentation).
+> Current official downloads and support are maintained in the [official TowerScout wiki](https://github.com/cdcai/TowerScout/wiki). This legacy-fork guide mirrors that release guidance; use the official location first.
+
+> **Applies to:** [supported release v0.1.3-rc.1](https://github.com/cdcai/TowerScout/releases/tag/v0.1.3-rc.1). **Guide updated:** 2026-10-28.
 
 Docker Desktop is one supported way to run TowerScout. You may use CPU or a
 compatible NVIDIA GPU.
@@ -36,7 +34,14 @@ containers.
   `-cuda128` Application Package, and use `-Gpu on`.
 
 Then follow [Install And First Run](Install-And-First-Run) or the complete
-[Docker CPU guide](https://github.com/J-Schulein/TowerScout/blob/ca24d6f351a505dc16d0ac4f407adc50eb034b03/docs/docker-cpu-user-guide.md) / [Docker GPU guide](https://github.com/J-Schulein/TowerScout/blob/ca24d6f351a505dc16d0ac4f407adc50eb034b03/docs/docker-gpu-user-guide.md).
+[Docker CPU guide](https://github.com/cdcai/TowerScout/blob/412411786f24b3dddda02506ca44bf9b77f9874d/docs/docker-cpu-user-guide.md) / [Docker GPU guide](https://github.com/cdcai/TowerScout/blob/412411786f24b3dddda02506ca44bf9b77f9874d/docs/docker-gpu-user-guide.md).
+
+## Switch Between Docker And Podman
+
+Run only the engine selected for the current TowerScout installation. Stop
+TowerScout using that engine before switching. Follow the
+[switching and recovery steps](Podman-Guidance#switch-between-docker-and-podman),
+which preserve the separate named volumes used by each engine.
 
 ## Common Docker Symptoms
 
@@ -49,5 +54,6 @@ Then follow [Install And First Run](Install-And-First-Run) or the complete
 - **Port 5000 is busy:** choose another port and record it; use that port on
   setup, start, status, and the browser address.
 - **Organization blocks Docker Desktop:** do not bypass the policy. You may
-  choose Podman only if that engine is permitted and its prerequisites can be
-  met.
+  choose Podman if it is permitted and its prerequisites can be met. Check
+  the [qualification scope](Releases-And-Supported-Versions#tested-configurations)
+  before treating a different installation layout as qualified.
